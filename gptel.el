@@ -929,7 +929,8 @@ To enable this face for responses, `gptel-highlight-methods' must be set."
   :group 'gptel)
 
 (defface gptel-response-fringe-highlight
-  '((t :inherit outline-1 :height reset))
+  '((t :inherit outline-1
+       ,@(when (>= emacs-major-version 28) `(:height reset))))
   "LLM response fringe/margin face when using `gptel-highlight-mode'.
 
 To enable response highlights in the fringe, `gptel-highlight-methods'
