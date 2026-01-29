@@ -378,7 +378,7 @@ documention.  Return nil if user does not provide a number, for default."
     (when (not (stringp (car val)))
       (setcar val (number-to-string (car val)))))
   (let* ((minibuffer-default-prompt-format "")
-	 (num (read-number prompt -1 history)))
+	 (num (read-number prompt -1)))
     (if (= num -1) nil num)))
 
 (defun gptel-system-prompt--format (&optional message)
