@@ -1393,7 +1393,7 @@ specified.
 
 With prefix arg COPY, copy the Curl command for the request to the
 kill ring instead."
-  (interactive "P" lisp-data-mode fundamental-mode)
+  (interactive "P")
   (unless (equal (buffer-name) "*gptel-query*")
     (user-error "This command is meant for use in a gptel dry-run buffer"))
   (save-excursion
