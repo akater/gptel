@@ -357,7 +357,7 @@ received."
                      (input (gptel--json-read-string
                              (mapconcat
                               (lambda (delta) (map-nested-elt delta '(:payload :delta :toolUse :input)))
-                              deltas))))
+                              deltas ""))))
                  (push
                   (list :toolUse (list :input input :name name :toolUseId id))
                   contents)))
