@@ -211,6 +211,8 @@
   'gptel-set-topic 'gptel-org-set-topic "0.7.5")
 
 (declare-function markdown-link-at-pos "markdown-mode")
+(when (< emacs-major-version 28)
+  (defalias 'lisp-data-mode 'lisp-mode))
 
 (eval-when-compile
   (require 'subr-x))
